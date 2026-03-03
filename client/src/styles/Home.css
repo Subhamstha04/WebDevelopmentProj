@@ -1,0 +1,145 @@
+body {
+  margin: 0;
+  background: #f0f2f5;
+  font-family: Arial;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 10px 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #1877f2;
+}
+
+.searchBar {
+  position: relative;
+}
+
+.searchBar input {
+  padding: 8px 12px 8px 30px;
+  border-radius: 20px;
+  border: 1px solid #ddd;
+  width: 250px;
+}
+
+.searchIcon {
+  position: absolute;
+  left: 10px;
+  top: 9px;
+  color: gray;
+}
+
+.navIcons svg {
+  margin: 0 10px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* LAYOUT */
+.mainContent {
+  display: flex;
+}
+
+.sideBar {
+  width: 20%;
+  padding: 20px;
+  background: white;
+  min-height: 100vh;
+}
+
+.profileSection {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.profileSection img {
+  border-radius: 50%;
+}
+
+.sideBar p {
+  margin: 15px 0;
+  cursor: pointer;
+}
+
+/* FEED */
+.feedArea {
+  width: 60%;
+  padding: 20px;
+}
+
+.createPostBox {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+.createPostBox input {
+  width: 95%;
+  margin-bottom: 8px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.createPostBox textarea {
+  width: 95%;
+  min-height: 90px;
+  margin-bottom: 12px;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  resize: none;
+}
+
+.postButtons {
+  display: flex;
+  gap: 10px;
+}
+
+.postButtons button {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.imageBtn {
+  background: #e4e6eb;
+}
+
+.postButtons button:last-child {
+  background: #1877f2;
+  color: white;
+}
+
+.postCard {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.postImage {
+  width: 100%;
+  margin-top: 12px;
+  border-radius: 10px;
+}
+
+.postActions {
+  margin-top: 10px;
+  color: gray;
+}

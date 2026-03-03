@@ -1,0 +1,45 @@
+.authContainer {
+  text-align: center;
+  margin-top: 80px;
+}
+
+.authBox {
+  width: 350px;
+  margin: auto;
+  padding: 25px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.08);
+}
+
+.authBox h2 {
+  margin-bottom: 20px;
+}
+
+.authBox input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.authBox button {
+  width: 100%;
+  margin-top: 15px;
+  padding: 12px;
+  background: linear-gradient(45deg,#1877f2,#0d6efd);
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.authBox p {
+  margin-top: 15px;
+}
+
+.authBox a {
+  color: #1877f2;
+  text-decoration: none;
+}

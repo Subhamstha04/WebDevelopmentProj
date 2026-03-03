@@ -1,0 +1,19 @@
+/* Global Dark Mode */
+
+.dark {
+  background-color: #18191a;
+  color: white;
+  min-height: 100vh;
+}
+
+.dark input,
+.dark textarea {
+  background-color: #242526;
+  color: white;
+  border: 1px solid #555;
+}
+
+.dark button {
+  background-color: #3a3b3c;
+  color: white;
+}

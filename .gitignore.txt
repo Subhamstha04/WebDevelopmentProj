@@ -1,0 +1,21 @@
+# Ignore node_modules in both client and server
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Common ignores for Node.js projects
+.env
+.env.local
+npm-debug.log
+yarn-error.log
+.DS_Store
+Thumbs.db
+
+# If you build frontend
+client/dist/
+client/build/
+client/.next/
+
+# Other temp files
+*.log
+tmp/
